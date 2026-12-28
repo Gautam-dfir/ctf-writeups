@@ -1,0 +1,7 @@
+# JYU (id 7)
+
+- Category: forensics
+- Value: 50 pts
+- Solves at wave close: 337
+- Status: SOLVED (by team, before automation was set up)
+- Recorded: 2026-10-24 19:19
